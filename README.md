@@ -18,4 +18,24 @@ Data pulled from the Census by our notebook (saved copies)
 
 Created by our notebook
 | File | Description |
-- model_table.csv | Final cleaned dataset used for all models: 182 cities, target and 9 predictors 
+- model_table.csv | Final cleaned dataset used for all models: 182 cities, target and 9 predictors
+
+
+Census API Key
+
+Our notebook pulls the American Community Survey (ACS) data directly from the U.S. Census Bureau's Data API:
+
+- API website: https://www.census.gov/data/developers.html
+- Data used: ACS 5-year estimates, https://api.census.gov/data/{year}/acs/acs5
+
+The Census API is free, but it uses an API key to identify who is making requests. We did not upload our key to this repository, so you'll need your own to run the notebook.
+
+#How we got our API key
+1. Go to the sign-up page: https://api.census.gov/data/key_signup.html
+2. Enter an organization name (we used Cal Poly) and an email address, then hit submit.
+3. The Census emails you a key.
+4. Click the activation link in that email.
+
+#How to add the key so the notebook runs
+1. In the same folder as the notebook, create a plain text file named "census_key.txt".
+2. Paste only the key into it.
