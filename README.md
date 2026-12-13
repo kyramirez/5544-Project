@@ -15,7 +15,7 @@
 Original data (downloaded from the source)
 | File | Source | Descriptions
 - City_zori_uc_sfrcondomfr_sm_sa_month.csv | Zillow Research | Zillow Observed Rent Index (ZORI): monthly rent by city
-- laborforceandunemployment_mo….csv | California EDD (data.ca.gov) | Local Area Unemployment Statistics (LAUS): monthly labor force and unemployment by city
+- edd_laus.csv | California EDD (data.ca.gov) | Local Area Unemployment Statistics (LAUS): monthly labor force and unemployment by city
 - la.data.11.California.zip | Bureau of Labor Statistics | BLS LAUS data for California (zipped because of file size; unzip before running)
 - la.series| Bureau of Labor Statistics | Describes each BLS LAUS series (area and measure)
 - la.area.txt | Bureau of Labor Statistics | BLS LAUS area codes and names 
