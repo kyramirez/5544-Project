@@ -1,3 +1,9 @@
+Video: 
+- in VIDEO.pdf or found here: https://youtu.be/8ihk8NbweRo?si=DIieDif0bOj6QkMx
+Video Presentation Materials: 
+- FINALSLIDES.PDF
+Executive Summary:
+- FINALExecutiveSummary.ipynb & html
 Details Notebook:
 - FINALDetailsNotebook.ipynb
 
