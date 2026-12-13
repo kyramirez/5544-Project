@@ -1,13 +1,16 @@
-Video: 
+# Video: 
 - in VIDEO.pdf or found here: https://youtu.be/8ihk8NbweRo?si=DIieDif0bOj6QkMx
-Video Presentation Materials: 
+
+# Video Presentation Materials: 
 - FINALSLIDES.PDF
-Executive Summary:
-- FINALExecutiveSummary.ipynb & html
-Details Notebook:
+
+# Executive Summary:
+- FINALExecutiveSummary.html & FINALExecutiveSummary.ipynb
+
+# Details Notebook:
 - FINALDetailsNotebook.ipynb
 
-Data Files in This Repository
+## Data Files in This Repository
 
 Original data (downloaded from the source)
 | File | Source | Descriptions
